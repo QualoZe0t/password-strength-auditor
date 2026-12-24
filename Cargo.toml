@@ -1,0 +1,9 @@
+[package]
+name = "password-strength-auditor"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A defensive command-line password strength auditor"
+license = "MIT"
+
+[dependencies]
